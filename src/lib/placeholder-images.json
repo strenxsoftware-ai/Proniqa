@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "jewelry-1",
+      "description": "Exquisite Gold Bridal Necklace Set",
+      "imageUrl": "https://picsum.photos/seed/jewelry1/800/1000",
+      "imageHint": "gold necklace bridal"
+    },
+    {
+      "id": "jewelry-2",
+      "description": "Elegant Silver Hoop Earrings",
+      "imageUrl": "https://picsum.photos/seed/jewelry2/800/1000",
+      "imageHint": "silver earrings"
+    },
+    {
+      "id": "jewelry-3",
+      "description": "Rose Gold Festive Bangle Collection",
+      "imageUrl": "https://picsum.photos/seed/jewelry3/800/1000",
+      "imageHint": "rose gold bangles"
+    },
+    {
+      "id": "jewelry-4",
+      "description": "Minimalist Gold Band with Pearl",
+      "imageUrl": "https://picsum.photos/seed/jewelry4/800/1000",
+      "imageHint": "pearl ring gold"
+    },
+    {
+      "id": "jewelry-5",
+      "description": "Traditional Kundan Jhumkas",
+      "imageUrl": "https://picsum.photos/seed/jewelry5/800/1000",
+      "imageHint": "traditional jhumka earrings"
+    },
+    {
+      "id": "jewelry-6",
+      "description": "Contemporary Diamond Finish Choker",
+      "imageUrl": "https://picsum.photos/seed/jewelry6/800/1000",
+      "imageHint": "diamond choker necklace"
+    },
+    {
+      "id": "hero-jewelry",
+      "description": "Luxury jewelry collection showcase",
+      "imageUrl": "https://picsum.photos/seed/luxuryhero/1920/1080",
+      "imageHint": "jewelry aesthetic luxury"
+    }
+  ]
 }
