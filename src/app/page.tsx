@@ -207,7 +207,7 @@ export default function Home() {
           <p className="font-headline text-3xl md:text-4xl italic leading-snug">
             "Jewellery is not just an accessory; it is a whisper of your soul made visible."
           </p>
-          <p className="text-primary font-body tracking-[0.3em] uppercase text-xs">Proniqa Founder</p>
+          <p className="text-primary font-body tracking-[0.3em] uppercase text-xs">Monika, Proniqa Founder</p>
         </div>
       </section>
 
