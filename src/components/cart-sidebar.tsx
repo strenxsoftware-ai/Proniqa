@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useStore } from "@/lib/store";
@@ -13,7 +12,7 @@ export function CartSidebar() {
 
   if (cart.length === 0) {
     return (
-      <div className="flex flex-col items-center justify-center h-full gap-4 text-center opacity-60">
+      <div className="flex flex-col items-center justify-center h-full gap-4 text-center opacity-60 pt-12">
         <ShoppingBag className="w-12 h-12 mb-2" />
         <p className="font-headline text-lg">Your cart is as empty as a velvet box</p>
         <p className="text-sm">Explore our collection to find your sparkle</p>
@@ -22,9 +21,7 @@ export function CartSidebar() {
   }
 
   return (
-    <div className="flex flex-col h-full pt-6">
-      <h2 className="font-headline text-2xl mb-6 text-primary tracking-widest uppercase">Shopping Bag</h2>
-      
+    <div className="flex flex-col h-full pt-4">
       <ScrollArea className="flex-1 pr-4">
         <div className="space-y-6">
           {cart.map((item) => (

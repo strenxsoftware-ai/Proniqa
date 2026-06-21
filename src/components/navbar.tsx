@@ -78,6 +78,9 @@ export function Navbar() {
               </Button>
             </SheetTrigger>
             <SheetContent side="right" className="bg-background border-l-border/50 w-full sm:max-w-md">
+              <SheetHeader>
+                <SheetTitle className="font-headline text-xl text-primary uppercase tracking-wider">Shopping Bag</SheetTitle>
+              </SheetHeader>
               <CartSidebar />
             </SheetContent>
           </Sheet>
