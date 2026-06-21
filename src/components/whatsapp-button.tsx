@@ -1,4 +1,3 @@
-
 "use client";
 
 import React from "react";
@@ -9,27 +8,26 @@ export function WhatsAppButton() {
       href="https://wa.me/919696731313"
       target="_blank"
       rel="noopener noreferrer"
-      className="fixed bottom-8 right-8 z-[60] flex items-center gap-3 bg-[#25D366] text-white px-6 py-3 rounded-full shadow-[0_10px_40px_rgba(0,0,0,0.3)] hover:scale-105 transition-all duration-300 group"
+      className="fixed bottom-6 right-6 z-[60] flex items-center gap-2 bg-[#25D366] text-white p-3 rounded-full shadow-lg hover:scale-110 transition-all duration-300 group"
       aria-label="Contact us on WhatsApp"
     >
-      <div className="flex flex-col items-start leading-tight">
-        <span className="text-[10px] uppercase tracking-[0.2em] font-bold opacity-90">Need any help?</span>
-        <span className="text-sm font-bold">WhatsApp Us</span>
-      </div>
-      <div className="bg-white p-2 rounded-full shadow-inner">
+      <div className="bg-white p-1.5 rounded-full">
         <svg
           viewBox="0 0 24 24"
-          width="20"
-          height="20"
+          width="18"
+          height="18"
           fill="none"
           stroke="#25D366"
-          strokeWidth="2.5"
+          strokeWidth="3"
           strokeLinecap="round"
           strokeLinejoin="round"
         >
           <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
         </svg>
       </div>
+      <span className="hidden group-hover:block pr-2 text-[10px] font-bold uppercase tracking-widest whitespace-nowrap">
+        Chat with us
+      </span>
     </a>
   );
 }
