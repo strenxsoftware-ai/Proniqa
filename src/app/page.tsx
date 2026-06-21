@@ -9,6 +9,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Sparkles } from "lucide-react";
+import Link from "next/link";
 
 const JEWELRY_DATA: Product[] = [
   {
@@ -144,6 +145,7 @@ export default function Home() {
           <div className="flex flex-wrap items-center gap-4">
             <div className="space-y-1">
               <span className="text-[10px] uppercase tracking-widest opacity-40 px-1">Occasion</span>
+              <span className="sr-only">Occasion filter</span>
               <Select onValueChange={setFilterOccasion} defaultValue="All">
                 <SelectTrigger className="w-[160px] bg-secondary/20 border-border/50 rounded-none h-10">
                   <SelectValue placeholder="Occasion" />
@@ -159,6 +161,7 @@ export default function Home() {
 
             <div className="space-y-1">
               <span className="text-[10px] uppercase tracking-widest opacity-40 px-1">Material Finish</span>
+              <span className="sr-only">Finish filter</span>
               <Select onValueChange={setFilterFinish} defaultValue="All">
                 <SelectTrigger className="w-[160px] bg-secondary/20 border-border/50 rounded-none h-10">
                   <SelectValue placeholder="Finish" />
@@ -174,6 +177,7 @@ export default function Home() {
 
             <div className="space-y-1">
               <span className="text-[10px] uppercase tracking-widest opacity-40 px-1">Sort By</span>
+              <span className="sr-only">Sorting filter</span>
               <Select onValueChange={setSortOrder} defaultValue="default">
                 <SelectTrigger className="w-[160px] bg-secondary/20 border-border/50 rounded-none h-10">
                   <SelectValue placeholder="Sort By" />
@@ -232,7 +236,9 @@ export default function Home() {
           <div className="space-y-6">
             <h4 className="text-xs uppercase tracking-widest font-bold">Client Care</h4>
             <ul className="space-y-3 text-sm opacity-60 font-light">
-              <li className="hover:text-primary transition-colors cursor-pointer">Shipping & Returns</li>
+              <li>
+                <Link href="/shipping-and-returns" className="hover:text-primary transition-colors">Shipping & Returns</Link>
+              </li>
               <li className="hover:text-primary transition-colors cursor-pointer">Jewellery Care</li>
               <li className="hover:text-primary transition-colors cursor-pointer">Gift Cards</li>
               <li className="hover:text-primary transition-colors cursor-pointer">Contact Us</li>
@@ -247,15 +253,15 @@ export default function Home() {
                 placeholder="EMAIL ADDRESS" 
                 className="bg-transparent border-b border-border/50 py-2 w-full text-xs focus:outline-none focus:border-primary transition-colors"
               />
-              <button className="text-primary ml-4 hover:scale-110 transition-transform">JOIN</button>
+              <button className="text-primary ml-4 hover:scale-110 transition-transform uppercase text-[10px] font-bold">JOIN</button>
             </div>
           </div>
         </div>
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 border-t border-border/20 pt-12 opacity-40 text-[10px] tracking-widest">
           <p>© 2026 PRONIQA. ALL RIGHTS RESERVED.</p>
-          <div className="flex gap-8">
-            <span>PRIVACY POLICY</span>
-            <span>TERMS OF SERVICE</span>
+          <div className="flex gap-8 uppercase">
+            <span>Privacy Policy</span>
+            <span>Terms of Service</span>
           </div>
         </div>
       </footer>
