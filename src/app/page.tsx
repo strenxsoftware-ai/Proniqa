@@ -105,8 +105,8 @@ export default function Home() {
       <section className="relative h-[85vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
-            src={PlaceHolderImages.find(img => img.id === "hero-jewelry")?.imageUrl} 
-            alt="Proniqa Hero" 
+            src="/PRONIQA.PNG" 
+            alt="Proniqa Hero Banner" 
             className="w-full h-full object-cover opacity-30 scale-105 hover:scale-100 transition-transform duration-[10s]"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
