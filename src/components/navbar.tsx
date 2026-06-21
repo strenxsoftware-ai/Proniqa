@@ -12,7 +12,6 @@ import {
 } from "@/components/ui/sheet";
 import { Badge } from "@/components/ui/badge";
 import { CartSidebar } from "@/components/cart-sidebar";
-import { AISparkleStylistModal } from "@/components/ai-stylist-modal";
 import Link from "next/link";
 
 export function Navbar() {
@@ -34,8 +33,6 @@ export function Navbar() {
         </div>
 
         <div className="flex items-center gap-4">
-          <AISparkleStylistModal />
-          
           <Sheet>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon" className="relative text-primary">
