@@ -252,7 +252,7 @@ export default function Home() {
           </div>
         </div>
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 border-t border-border/20 pt-12 opacity-40 text-[10px] tracking-widest">
-          <p>© 2024 PRONIQA. ALL RIGHTS RESERVED.</p>
+          <p>© 2026 PRONIQA. ALL RIGHTS RESERVED.</p>
           <div className="flex gap-8">
             <span>PRIVACY POLICY</span>
             <span>TERMS OF SERVICE</span>
