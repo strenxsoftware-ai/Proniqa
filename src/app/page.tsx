@@ -12,6 +12,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { Sparkles } from "lucide-react";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 import Link from "next/link";
+import Image from "next/image";
 
 const JEWELRY_DATA: Product[] = [
   {
@@ -104,10 +105,12 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative h-[85vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
-          <img 
+          <Image 
             src="/PRONIQA.PNG" 
             alt="Proniqa Hero Banner" 
-            className="w-full h-full object-cover opacity-30 scale-105 hover:scale-100 transition-transform duration-[10s]"
+            fill
+            priority
+            className="object-cover opacity-30 scale-105 hover:scale-100 transition-transform duration-[10s]"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
         </div>
