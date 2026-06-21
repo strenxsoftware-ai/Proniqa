@@ -239,7 +239,9 @@ export default function Home() {
               <li>
                 <Link href="/shipping-and-returns" className="hover:text-primary transition-colors">Shipping & Returns</Link>
               </li>
-              <li className="hover:text-primary transition-colors cursor-pointer">Jewellery Care</li>
+              <li>
+                <Link href="/jewellery-care" className="hover:text-primary transition-colors">Jewellery Care</Link>
+              </li>
               <li className="hover:text-primary transition-colors cursor-pointer">Gift Cards</li>
               <li className="hover:text-primary transition-colors cursor-pointer">Contact Us</li>
             </ul>
