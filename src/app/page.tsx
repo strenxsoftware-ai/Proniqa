@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useMemo } from "react";
@@ -9,6 +10,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Sparkles } from "lucide-react";
+import { WhatsAppButton } from "@/components/whatsapp-button";
 import Link from "next/link";
 
 const JEWELRY_DATA: Product[] = [
@@ -30,7 +32,7 @@ const JEWELRY_DATA: Product[] = [
     finish: "Silver",
     occasion: "Casual",
     imageUrl: PlaceHolderImages.find(img => img.id === "jewelry-2")?.imageUrl || "",
-    description: "Everyday elegance meets modern minimalism. Light-weight sterling silver finish hoops for effortless style."
+    description: "Everyday elegance meets modern minimalism. Light-weight sterling silver finish hooks for effortless style."
   },
   {
     id: "p3",
@@ -214,6 +216,9 @@ export default function Home() {
           <p className="text-primary font-body tracking-[0.3em] uppercase text-xs">Monika, Proniqa Founder</p>
         </div>
       </section>
+
+      {/* WhatsApp Floating Button */}
+      <WhatsAppButton />
 
       {/* Footer */}
       <footer className="border-t border-border/30 bg-background pt-24 pb-12 px-6">
