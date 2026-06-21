@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState, useMemo } from "react";
@@ -9,7 +8,7 @@ import { Product } from "@/lib/store";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { Sparkles, ChevronDown } from "lucide-react";
+import { Sparkles } from "lucide-react";
 
 const JEWELRY_DATA: Product[] = [
   {
@@ -104,7 +103,7 @@ export default function Home() {
         <div className="absolute inset-0">
           <img 
             src={PlaceHolderImages.find(img => img.id === "hero-jewelry")?.imageUrl} 
-            alt="Monika Luxe Hero" 
+            alt="Proniqa Hero" 
             className="w-full h-full object-cover opacity-30 scale-105 hover:scale-100 transition-transform duration-[10s]"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
@@ -208,7 +207,7 @@ export default function Home() {
           <p className="font-headline text-3xl md:text-4xl italic leading-snug">
             "Jewellery is not just an accessory; it is a whisper of your soul made visible."
           </p>
-          <p className="text-primary font-body tracking-[0.3em] uppercase text-xs">Monika, Founder</p>
+          <p className="text-primary font-body tracking-[0.3em] uppercase text-xs">Proniqa Founder</p>
         </div>
       </section>
 
@@ -216,7 +215,7 @@ export default function Home() {
       <footer className="border-t border-border/30 bg-background pt-24 pb-12 px-6">
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-24">
           <div className="space-y-6">
-            <h3 className="font-headline text-2xl text-primary font-bold">MONIKA LUXE</h3>
+            <h3 className="font-headline text-2xl text-primary font-bold tracking-widest uppercase">PRONIQA</h3>
             <p className="text-sm opacity-60 leading-relaxed font-light">
               Redefining luxury artificial jewellery with an ethereal touch. Curating pieces that transcend time.
             </p>
@@ -253,7 +252,7 @@ export default function Home() {
           </div>
         </div>
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 border-t border-border/20 pt-12 opacity-40 text-[10px] tracking-widest">
-          <p>© 2024 MONIKA LUXE. ALL RIGHTS RESERVED.</p>
+          <p>© 2024 PRONIQA. ALL RIGHTS RESERVED.</p>
           <div className="flex gap-8">
             <span>PRIVACY POLICY</span>
             <span>TERMS OF SERVICE</span>

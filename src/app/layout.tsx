@@ -1,11 +1,10 @@
-
 import type {Metadata} from 'next';
 import './globals.css';
 import { StoreProvider } from '@/lib/store';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'Monika Luxe | Artificial Jewellery',
+  title: 'Proniqa | Artificial Jewellery',
   description: 'Ethereal artificial jewellery curated for every occasion.',
 };
 

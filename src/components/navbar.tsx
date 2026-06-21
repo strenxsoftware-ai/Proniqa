@@ -1,7 +1,6 @@
-
 "use client";
 
-import { ShoppingBag, Heart, Sparkles, Menu } from "lucide-react";
+import { ShoppingBag, Heart } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useStore } from "@/lib/store";
 import {
@@ -15,7 +14,6 @@ import { Badge } from "@/components/ui/badge";
 import { CartSidebar } from "@/components/cart-sidebar";
 import { AISparkleStylistModal } from "@/components/ai-stylist-modal";
 import Link from "next/link";
-import { useState } from "react";
 
 export function Navbar() {
   const { cart, wishlist } = useStore();
@@ -25,8 +23,8 @@ export function Navbar() {
     <nav className="sticky top-0 z-50 ethereal-blur border-b border-border/30 px-6 py-4">
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         <div className="flex items-center gap-8">
-          <Link href="/" className="font-headline text-2xl tracking-widest text-primary font-bold">
-            MONIKA LUXE
+          <Link href="/" className="font-headline text-2xl tracking-widest text-primary font-bold uppercase">
+            PRONIQA
           </Link>
           <div className="hidden md:flex items-center gap-6 text-sm uppercase tracking-widest font-medium opacity-80">
             <Link href="/#catalog" className="hover:text-primary transition-colors">Catalog</Link>
