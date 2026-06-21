@@ -106,7 +106,7 @@ export default function Home() {
       <section className="relative h-[85vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <Image 
-            src="/PRONIQA.PNG" 
+            src="/PRONIQAA.png" 
             alt="Proniqa Hero Banner" 
             fill
             priority
